@@ -1,0 +1,20 @@
+INFO:     Started server process [9249]
+INFO:     Waiting for application startup.
+2026-02-04 12:26:23,384 - src.infrastructure.adapters.task_manager_impl - INFO - 任务管理器已启动，最大并发任务数: 3
+2026-02-04 12:26:23,384 - src.presentation.api.main - INFO - 应用启动完成
+2026-02-04 12:26:23,384 - src.infrastructure.adapters.task_manager_impl - INFO - 工作线程 0 已启动
+2026-02-04 12:26:23,384 - src.infrastructure.adapters.task_manager_impl - INFO - 工作线程 1 已启动
+2026-02-04 12:26:23,384 - src.infrastructure.adapters.task_manager_impl - INFO - 工作线程 2 已启动
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56553 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56553 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-02-04 12:27:00,746 - src.infrastructure.adapters.task_manager_impl - INFO - 工作线程 0 被取消
+2026-02-04 12:27:00,746 - src.infrastructure.adapters.task_manager_impl - INFO - 工作线程 1 被取消
+2026-02-04 12:27:00,746 - src.infrastructure.adapters.task_manager_impl - INFO - 工作线程 2 被取消
+2026-02-04 12:27:00,747 - src.infrastructure.adapters.task_manager_impl - INFO - 任务管理器已停止
+2026-02-04 12:27:00,747 - src.presentation.api.main - INFO - 应用关闭完成
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9249]
